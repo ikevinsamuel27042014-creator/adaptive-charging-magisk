@@ -1,2 +1,2 @@
 # adaptive-charging-magisk
-Smart Magisk Module which learns you charging patters
+Smart Magisk Module which learns you charging patterns
