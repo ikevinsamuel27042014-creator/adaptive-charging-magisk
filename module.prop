@@ -1,0 +1,6 @@
+id=adaptive_charging_magisk
+name=Adaptive Charging Magisk
+version=v1.0
+versionCode=100
+author=Kevin Samuel
+description=Smart Magisk module that learns your charging patterns and protects battery health.
